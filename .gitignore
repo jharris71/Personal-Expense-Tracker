@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+expense_tracker.json
+Practise/
+json_practise.json
